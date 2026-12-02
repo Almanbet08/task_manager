@@ -49,7 +49,7 @@ The application allows users to register, authenticate, and manage their persona
 Clone the repository:
 
 ```bash
-git clone https://github.com/Almanbet-22/task_manager
+git clone https://github.com/Almanbet08/task_manager
 cd task_manager
 ```
 
