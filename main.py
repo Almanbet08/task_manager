@@ -1,4 +1,4 @@
-from router import router as tasks_router
+from tasks_router import router as tasks_router
 from auth_router import router as auth_router
 from fastapi import FastAPI
 from contextlib import asynccontextmanager

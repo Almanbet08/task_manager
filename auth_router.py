@@ -1,5 +1,4 @@
 from fastapi import APIRouter, HTTPException, status, Depends
-from fastapi.params import Depends
 from sqlalchemy import select
 from fastapi.security import OAuth2PasswordRequestForm
 from auth import verify_password, create_access_token

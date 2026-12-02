@@ -1,4 +1,4 @@
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, EmailStr, Field
 
 
 class STaskBase(BaseModel):
@@ -20,11 +20,11 @@ class STaskUpdate(STaskBase):
     is_completed: bool | None = None
 
 class SUserRegister(BaseModel):
-    email: str
-    password: str
+    email: EmailStr
+    password: str = Field(min_length=8, max_length=128)
 
 class SUserLogin(BaseModel):
-    email: str
+    email: EmailStr
     password: str
 
 class SUser(BaseModel):
